@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://karyaku-kreatif.github.io/sitemap.xml
