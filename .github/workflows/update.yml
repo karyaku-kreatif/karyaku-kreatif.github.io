@@ -1,1 +1,161 @@
+name: Auto Update Play Store Apps
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.10'
+
+      - name: Install Dependencies
+        run: pip install --upgrade requests google-play-scraper
+
+      - name: Run Scraper Script
+        run: |
+          python3 - << 'EOF'
+          import requests, re, json, os, time, sys
+          from google_play_scraper import app, search
+
+          DEV_ID = "7457413081606165342"
+          url = f"https://play.google.com/store/apps/dev?id={DEV_ID}&hl=id&gl=id"
+          headers = {
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+              "Accept-Language": "id-ID,id;q=0.9",
+          }
+
+          # Data lama: cadangan kalau satu aplikasi gagal diambil
+          old = {}
+          if os.path.exists('apps.json'):
+              try:
+                  with open('apps.json', encoding='utf-8') as f:
+                      old = {a['appId']: a for a in json.load(f)}
+              except Exception as e:
+                  print(f"apps.json lama tidak terbaca: {e}")
+
+          ids = []
+          def add(x):
+              if x not in ids:
+                  ids.append(x)
+
+          regions = [('id', 'id'), ('en', 'us'), ('en', 'gb')]
+          def fetch(aid):
+              for lang, country in regions:
+                  try:
+                      return app(aid, lang=lang, country=country)
+                  except Exception as err:
+                      print(f"  {aid} gagal di {country}: {err}")
+              return None
+
+          # ---------- Jalur 1: halaman developer ----------
+          html, links = "", []
+          for attempt in range(1, 4):
+              try:
+                  html = requests.get(url, headers=headers, timeout=30).text
+              except Exception as e:
+                  print(f"Percobaan {attempt} error: {e}")
+              links = list(dict.fromkeys(re.findall(r'/store/apps/details\?id=([a-zA-Z0-9_.]+)', html)))
+              print(f"Percobaan {attempt}: {len(links)} link")
+              if links:
+                  break
+              time.sleep(15)
+          for x in links:
+              add(x)
+
+          # Semua teks berbentuk package name di HTML (bukan hanya link)
+          text = html.replace("\\u003d", "=").replace("\\/", "/")
+          tokens = set(re.findall(r'\b[a-z][a-z0-9_]*(?:\.[A-Za-z0-9_]+){2,}\b', text))
+          bad_prefix = ("com.google", "com.android", "android.", "org.", "www.", "schema.", "play.google", "support.google", "developer.android")
+          bad_suffix = (".js", ".css", ".png", ".jpg", ".svg", ".html", ".json", ".com", ".net", ".org")
+          tokens = {t for t in tokens if not t.startswith(bad_prefix) and not t.lower().endswith(bad_suffix)}
+          cands = {t for t in tokens if t not in ids}
+          print(f"Kandidat package dari HTML: {len(cands)}")
+
+          # ---------- Jalur 2: pencarian ----------
+          for q in ["Karyaku Kreatif", "Karyaku", "KaryakuKreatif"]:
+              try:
+                  for r in search(q, lang='id', country='id', n_hits=30):
+                      cands.add(r['appId'])
+              except Exception as e:
+                  print(f"Search '{q}' gagal: {e}")
+
+          # Kandidat hanya diterima kalau developer-nya cocok
+          for aid in list(cands)[:150]:
+              if aid in ids:
+                  continue
+              try:
+                  d = app(aid, lang='id', country='id')
+              except Exception:
+                  continue
+              if str(d.get('developerId')) == DEV_ID:
+                  add(aid)
+                  print(f"  + ditemukan: {aid}")
+
+          # ---------- Jalur 3: daftar manual ----------
+          manual = []
+          if os.path.exists('app_ids.txt'):
+              with open('app_ids.txt', encoding='utf-8') as f:
+                  manual = [l.strip() for l in f if l.strip() and not l.strip().startswith('#')]
+          print(f"app_ids.txt: {len(manual)} ID")
+          for x in manual:
+              add(x)
+
+          if not ids:
+              print("Tidak ada aplikasi ditemukan, apps.json TIDAK diubah.")
+              sys.exit(1)
+
+          # ---------- Ambil detail ----------
+          apps = []
+          for aid in ids:
+              d = fetch(aid)
+              if d:
+                  apps.append({
+                      'appId': d.get('appId'),
+                      'title': d.get('title'),
+                      'icon': d.get('icon'),
+                      'summary': d.get('summary'),
+                      'scoreText': d.get('scoreText'),
+                      'installs': d.get('installs'),
+                      'url': f"https://play.google.com/store/apps/details?id={d.get('appId')}"
+                  })
+              elif aid in old:
+                  print(f"{aid}: pakai data lama")
+                  apps.append(old[aid])
+              else:
+                  print(f"{aid}: DILEWATI")
+
+          # Aplikasi lama tidak boleh hilang karena Google membalas lebih pendek
+          have = {a['appId'] for a in apps}
+          for aid, a in old.items():
+              if aid not in have:
+                  print(f"{aid}: dipertahankan dari apps.json lama")
+                  apps.append(a)
+
+          if not apps:
+              print("Hasil kosong, apps.json TIDAK diubah.")
+              sys.exit(1)
+
+          with open('apps.json', 'w', encoding='utf-8') as f:
+              json.dump(apps, f, ensure_ascii=False, indent=4)
+          print(f"Berhasil: {len(apps)} aplikasi.")
+          EOF
+
+      - name: Commit and Push changes if any
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+          git add apps.json
+          git diff --staged --quiet || (git commit -m "Auto-update apps list" && git push)
 
