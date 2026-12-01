@@ -1,1 +1,137 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kebijakan Privasi & Penghapusan Data - Karyaku Kreatif</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Plus Jakarta Sans',sans-serif}
+.pl p,.pl ul,.pl ol{margin-top:.6rem}
+.pl ul{list-style:disc;padding-left:1.25rem}.pl ol{list-style:decimal;padding-left:1.25rem}
+.pl li{margin-top:.3rem}.pl a{color:#2563eb;font-weight:500;text-decoration:underline}
+.pl code{font-size:.75rem;background:#f1f5f9;padding:1px 4px;border-radius:4px}
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}
+details[open]>summary .chev{transform:rotate(180deg)}.chev{transition:transform .15s}
+dialog{margin:auto;padding:0;border:0;border-radius:1rem;width:min(42rem,calc(100% - 1.5rem));max-height:88vh;overflow:hidden}
+dialog::backdrop{background:rgba(15,23,42,.55)}
+dialog[open]{display:flex;flex-direction:column}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
 
+<header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+  <div class="max-w-3xl mx-auto px-4 py-3 flex justify-between items-center gap-3">
+    <div class="flex items-center gap-3">
+      <div class="w-9 h-9 rounded-lg bg-blue-600 text-white font-bold flex items-center justify-center">K</div>
+      <div><h1 class="font-bold text-slate-900 leading-tight">Karyaku Kreatif</h1><p class="text-xs text-slate-500">Kebijakan Privasi & Keamanan Data</p></div>
+    </div>
+    <a href="#data-deletion" class="text-xs sm:text-sm font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 px-3 py-2 rounded-lg">Hapus Data</a>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-4 py-8 flex-grow space-y-10 w-full">
+
+  <section>
+    <h2 class="text-2xl font-bold text-slate-900">Kebijakan Privasi</h2>
+    <p class="mt-2 text-slate-600 leading-relaxed">Dokumen ini berlaku untuk <strong>seluruh aplikasi Android</strong> Karyaku Kreatif di Google Play Store, termasuk aplikasi yang dikembangkan di masa mendatang. Pilih aplikasi di bawah untuk melihat rincian privasinya.</p>
+    <p class="mt-2 text-xs text-slate-500">Terakhir diperbarui: 24 November 2026</p>
+  </section>
+
+  <section>
+    <h3 class="font-bold text-slate-900 mb-3">Pilih aplikasi</h3>
+    <div id="apps" class="grid sm:grid-cols-2 gap-3"></div>
+  </section>
+
+  <section>
+    <h3 class="font-bold text-slate-900 mb-3">Ketentuan umum (semua aplikasi)</h3>
+    <div id="general" class="bg-white border border-slate-200 rounded-xl divide-y divide-slate-200"></div>
+  </section>
+
+  <section id="data-deletion" class="bg-amber-50 border border-amber-200 rounded-xl p-5 text-sm text-amber-900 leading-relaxed scroll-mt-20">
+    <h3 class="text-lg font-bold">Hak Pengguna & Penghapusan Data</h3>
+    <p class="mt-2">Sesuai kebijakan Google Play, Anda berhak meminta penghapusan akun dan seluruh data pribadi yang terkait dengan aplikasi kami tanpa harus memasang kembali aplikasi.</p>
+    <p class="mt-2"><strong>Chat Saver, GPS Navigator, Morse Detector, Translator, Format Converter, Code Scanner, File Transfer, Papan Bersama WiFi, Scan Inspector, Math Quiz, SMS Planner, GPS Toolkit, Kuis 2k26, dan LAN Chat</strong> tidak memiliki akun dan tidak menyimpan data pribadi di server kami. Datanya hanya ada di perangkat Anda dan dihapus dengan menghapus data aplikasi atau mencopotnya (lihat rincian di tiap aplikasi). Chat Saver bahkan dapat dihapus langsung dari dalam aplikasi.</p>
+    <div class="bg-white rounded-lg border border-amber-200 p-4 mt-3 text-slate-700">
+      <h4 class="font-bold text-slate-900">Aplikasi kuis dengan login Google (Kuis Pengetahuan Umum, Kuis Fisika, Kuis Matematika)</h4>
+      <ol class="list-decimal pl-5 mt-2 space-y-1">
+        <li>Kirim email ke <a class="text-blue-600 font-semibold hover:underline" href="mailto:karyakukreatif@gmail.com">karyakukreatif@gmail.com</a>.</li>
+        <li>Subjek: <strong>"Permohonan Penghapusan Data - [Nama Aplikasi]"</strong>, misalnya <em>Permohonan Penghapusan Data - Kuis Pengetahuan Umum</em>.</li>
+        <li>Cantumkan <strong>alamat email akun Google</strong> yang Anda pakai untuk login.</li>
+      </ol>
+      <p class="mt-3"><strong>Data yang dihapus permanen:</strong> profil (nama, email, ID pengguna Google), seluruh riwayat skor, poin, dan progres permainan, serta catatan akun di database server kami.</p>
+      <p class="mt-2"><strong>Waktu proses:</strong> maksimal <strong>7 hingga 14 hari kerja</strong> setelah permohonan diterima. Setelah itu data dihapus permanen dan tidak dapat dipulihkan.</p>
+    </div>
+  </section>
+
+  <section class="bg-white border border-slate-200 rounded-xl p-5 text-sm">
+    <h3 class="font-bold text-slate-900">Hubungi kami</h3>
+    <p class="mt-1 text-slate-600">Pertanyaan, saran, atau permohonan terkait privasi dan keamanan data:</p>
+    <p class="mt-2"><strong>Pengembang:</strong> Karyaku Kreatif &middot; <strong>Lokasi:</strong> Indonesia<br><strong>Email:</strong> <a href="mailto:karyakukreatif@gmail.com" class="text-blue-600 hover:underline font-semibold">karyakukreatif@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="bg-slate-900 text-slate-400 py-6 text-center text-xs">
+  <p>&copy; 2026 <strong>Karyaku Kreatif</strong>. Hak Cipta Dilindungi Undang-Undang.</p>
+</footer>
+
+<dialog id="modal" aria-labelledby="m-title">
+  <div class="flex items-start justify-between gap-3 p-5 border-b border-slate-200 bg-white">
+    <div><h2 id="m-title" class="text-lg font-bold text-slate-900"></h2><p id="m-sub" class="text-xs text-slate-500 mt-0.5"></p></div>
+    <button id="m-close" class="shrink-0 w-8 h-8 rounded-lg text-slate-500 hover:bg-slate-100 text-xl leading-none" aria-label="Tutup">&times;</button>
+  </div>
+  <div id="m-body" class="overflow-y-auto p-5 space-y-3 bg-slate-50 text-sm text-slate-700 leading-relaxed"></div>
+</dialog>
+
+<script>
+const MAIL='<a href="mailto:karyakukreatif@gmail.com">karyakukreatif@gmail.com</a>';
+const ul=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const L=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const NOACC='<p>Aplikasi ini tidak memiliki akun, login, atau Google Sign-In, dan kami tidak menjalankan server yang menyimpan data pribadi pengguna aplikasi ini.</p>';
+const ASK=`<p>Pertanyaan atau permohonan terkait data: ${MAIL} (subjek: "Privasi - [nama aplikasi]").</p>`;
+
+// Blok iklan dipakai bersama oleh semua aplikasi: hanya Start.io
+const ads=(o={})=>`<p>Aplikasi menampilkan iklan banner dan iklan layar penuh (interstitial) yang disediakan oleh satu jaringan iklan mitra, yaitu <strong>Start.io</strong> (sebelumnya StartApp).${o.freq||''} Saat memuat dan menampilkan iklan, SDK Start.io dapat mengumpulkan dan membagikan kepada mitranya: ID iklan (Advertising ID), alamat IP dan perkiraan lokasi dari IP, informasi perangkat dan sistem operasi, jenis koneksi, interaksi dengan iklan, serta data kinerja dan diagnostik, untuk menayangkan iklan, mengukur kinerja, mencegah kecurangan, dan bila diizinkan, personalisasi iklan.</p>
+${o.safe||''}
+<p>Kebijakan privasi mitra iklan:</p>${ul([L('https://www.start.io/policy/privacy-policy','Start.io')])}
+${o.ump===false?`<p><strong>Pilihan Anda.</strong> Anda dapat mereset ID iklan atau menonaktifkan personalisasi iklan lewat pengaturan Google di perangkat. Aplikasi tidak ditujukan untuk anak-anak dan tidak menayangkan iklan yang ditargetkan kepada anak-anak.</p>`:`<p><strong>Persetujuan dan pilihan Anda.</strong> Di Wilayah Ekonomi Eropa, Inggris, dan Swiss, formulir persetujuan Google (UMP) ditampilkan sebelum iklan dimuat, dan iklan hanya dimuat bila pilihan Anda mengizinkan. ${o.change||'Pilihan tersebut dapat diubah dengan menghapus data aplikasi atau memasang ulang aplikasi, atau dengan menghubungi kami.'} Di seluruh dunia, Anda dapat mereset ID iklan atau menonaktifkan personalisasi iklan lewat pengaturan Google di perangkat. Aplikasi tidak ditujukan untuk anak-anak dan tidak menayangkan iklan yang ditargetkan kepada anak-anak.</p>`}
+<p><strong>Pemeriksaan DNS pemblokir iklan.</strong> Saat dibuka, aplikasi melakukan pencarian DNS terhadap beberapa nama domain publik (${o.dns||'domain layanan iklan Start.io serta domain uji koneksi'}) untuk mengetahui apakah jaringan Anda memblokir domain iklan. Pencarian ini tidak membawa ${o.nodata||'data pribadi Anda'}; seperti setiap koneksi internet, penyedia DNS Anda dapat melihat nama domain yang dicari.</p>`;
+
+// Blok iklan khusus aplikasi kuis berlogin: hanya Start.io
+const adsStartio=()=>`<p>Aplikasi menampilkan iklan banner, iklan layar penuh (interstitial), dan iklan video berhadiah (rewarded) yang disediakan oleh satu jaringan iklan mitra, yaitu <strong>Start.io</strong> (sebelumnya StartApp). Saat memuat dan menampilkan iklan, SDK Start.io dapat mengumpulkan dan membagikan kepada mitranya: ID iklan (Advertising ID), alamat IP dan perkiraan lokasi dari IP, informasi perangkat dan sistem operasi, jenis koneksi, interaksi dengan iklan, serta data kinerja dan diagnostik, untuk menayangkan iklan, mengukur kinerja, mencegah kecurangan, dan bila diizinkan, personalisasi iklan.</p>
+<p>Kebijakan privasi mitra iklan:</p>${ul([L('https://www.start.io/policy/privacy-policy','Start.io')])}
+<p><strong>Pilihan Anda.</strong> Anda dapat mereset ID iklan atau menonaktifkan personalisasi iklan lewat pengaturan Google di perangkat. Aplikasi tidak ditujukan untuk anak-anak dan tidak menayangkan iklan yang ditargetkan kepada anak-anak.</p>
+<p><strong>Pemeriksaan DNS pemblokir iklan.</strong> Saat dibuka, aplikasi melakukan pencarian DNS terhadap nama domain layanan iklan Start.io (<em>req.startappservice.com</em>) untuk mengetahui apakah jaringan Anda memblokir domain iklan. Pencarian ini tidak membawa data pribadi Anda; seperti setiap koneksi internet, penyedia DNS Anda dapat melihat nama domain yang dicari.</p>`;
+
+// Blok iklan untuk aplikasi dengan dialog persetujuan "Iklan & Privasi" sendiri: hanya Start.io
+const adsConsent=(o={})=>`<p>Aplikasi menampilkan iklan banner dan iklan layar penuh (interstitial) yang disediakan oleh <strong>Start.io</strong> (sebelumnya StartApp). Saat memuat dan menampilkan iklan, SDK Start.io dapat mengumpulkan dan membagikan kepada mitranya: ID iklan (Advertising ID), alamat IP dan perkiraan lokasi dari IP, informasi perangkat dan sistem operasi, jenis koneksi, interaksi dengan iklan, serta data kinerja dan diagnostik, untuk menayangkan iklan, mengukur kinerja, mencegah kecurangan, dan bila diizinkan, personalisasi iklan. ${o.nodata||'Data yang Anda isi di aplikasi ini tidak dikirim ke Start.io.'}</p>
+<p><strong>Persetujuan Anda.</strong> Saat aplikasi pertama kali dibuka, dialog "Iklan & Privasi" meminta persetujuan Anda. SDK iklan baru dijalankan <strong>setelah Anda menekan "Setuju"</strong>. Bila Anda memilih "Tidak", tidak ada iklan yang dimuat dan aplikasi tetap dapat dipakai. Aplikasi ini tidak memakai formulir persetujuan Google (UMP). Pilihan dapat diubah dengan menghapus data aplikasi atau memasang ulang aplikasi, atau dengan menghubungi kami.</p>
+<p><strong>Pembatasan tampilan.</strong> Iklan layar penuh selalu didahului dialog hitung mundur dengan tombol "Lewati iklan", tidak muncul saat aplikasi baru dibuka (paling cepat 90 detik setelah aplikasi dibuka), berjarak minimal 3 menit antar-iklan, dan maksimal 4 kali per sesi.</p>
+<p>Kebijakan privasi mitra iklan:</p>${ul([L('https://www.start.io/policy/privacy-policy','Start.io')])}
+<p><strong>Pilihan lain.</strong> Anda dapat mereset ID iklan atau menonaktifkan personalisasi iklan lewat pengaturan Google di perangkat Android. Aplikasi tidak ditujukan untuk anak-anak dan tidak menayangkan iklan yang ditargetkan kepada anak-anak.</p>`;
+
+const quiz=(name)=>({sub:'Aplikasi kuis dengan login Google',items:[
+ ['Fungsi aplikasi',`<p>${name} adalah aplikasi kuis. Anda dapat masuk dengan Google agar skor dan poin tersimpan serta tersinkron antarperangkat.</p>`],
+ ['Data yang dikumpulkan',`<p><strong>Login Google (Google Sign-In)</strong>, bila Anda memilih masuk:</p>${ul(['Nama lengkap / nama tampilan','Alamat email','ID pengguna unik Google (User ID / Sub ID)'])}<p><strong>Progres aplikasi & game:</strong></p>${ul(['Riwayat skor, statistik jawaban, dan total poin.','Pencapaian dan tingkat level.'])}<p><strong>Informasi perangkat & diagnostik:</strong> Google Play Services dan SDK iklan dapat mengumpulkan tipe perangkat, versi sistem operasi, alamat IP, interaksi dengan iklan, dan Advertising ID.</p>`],
+ ['Tujuan penggunaan',ul(['<strong>Fungsi aplikasi:</strong> menghubungkan akun, menyimpan riwayat skor, dan menyinkronkan poin.','<strong>Pengelolaan akun:</strong> agar akun dan poin tidak tertukar atau hilang saat berpindah perangkat.','<strong>Iklan:</strong> menampilkan iklan lewat Start.io.','<strong>Peningkatan kualitas:</strong> memantau performa dan memperbaiki bug.'])],
+ ['Iklan dan mitra iklan',adsStartio()],
+ ['Keamanan',`<p>Data yang dikirim antara aplikasi dan server memakai enkripsi standar industri (HTTPS/SSL).</p>`],
+ ['Penghapusan data',`<p>Kirim email ke ${MAIL} dengan subjek <strong>"Permohonan Penghapusan Data - ${name}"</strong> dan cantumkan alamat email akun Google Anda. Profil, riwayat skor, poin, progres, dan catatan akun di server kami dihapus permanen dalam <strong>7 hingga 14 hari kerja</strong>.</p>`]
+]});
+
+const APPS=[
+ {id:'kuis-umum',name:'Kuis Pengetahuan Umum',desc:'Kuis dengan login Google',...quiz('Kuis Pengetahuan Umum')},
+ {id:'kuis-fisika',name:'Kuis Fisika',desc:'Kuis dengan login Google',...quiz('Kuis Fisika')},
+ {id:'kuis-matematika',name:'Kuis Matematika',desc:'Kuis dengan login Google',...quiz('Kuis Matematika')},
+ {id:'chat-saver',name:'Chat Saver',desc:'Tanpa akun, data hanya di perangkat',pkg:'com.KaryakuKreatif.ChatRecovery',
+  lead:`<div class="bg-blue-50 border border-blue-100 rounded-xl p-4"><p class="font-semibold text-slate-900">Ringkasnya: pesan Anda hanya berada di perangkat Anda.</p>${ul(['Pesan dan media tidak dikirim ke server kami maupun pihak ketiga.','Tidak ada akun. Iklan berasal dari jaringan mitra; isi pesan dan media Anda tidak pernah dibagikan kepada mereka.','Hanya aplikasi yang Anda aktifkan yang dicatat, dan tidak ada yang dicatat sebelum Anda menyetujui layar pembuka.','Semua data dapat dihapus kapan saja dari dalam aplikasi.'])}</div>`,
+  items:[
+  ['Fungsi aplikasi',`<p>Chat Saver membantu Anda melihat kembali pesan yang sudah diterima di perangkat Anda, termasuk pesan yang kemudian dihapus pengirimnya. Aplikasi membaca <strong>notifikasi pesan yang muncul di perangkat Anda sendiri</strong> dari aplikasi chat yang Anda aktifkan (WhatsApp dan WhatsApp Business secara bawaan; Telegram, Messenger, Instagram, Signal, LINE, Viber, Discord, WeChat, serta aplikasi SMS hanya bila Anda mengaktifkannya di Pengaturan). Aplikasi tidak dapat membaca pesan lama yang tidak pernah tampil sebagai notifikasi, dan tidak dapat mengakses akun chat Anda.</p>`],
+  ['Izin yang digunakan',ul(['<strong>Akses Notifikasi:</strong> fungsi inti, membaca notifikasi pesan dari aplikasi yang Anda aktifkan. Hanya aktif setelah Anda menyetujuinya di pengaturan Android dan dapat dicabut kapan saja.','<strong>POST_NOTIFICATIONS:</strong> menampilkan status layanan dan peringatan saat pesan terdeteksi dihapus (dapat dimatikan di Pengaturan).','<strong>FOREGROUND_SERVICE (specialUse):</strong> menjaga layanan pencatat tidak dimatikan sistem; notifikasi tetap ditampilkan.','<strong>RECEIVE_BOOT_COMPLETED:</strong> melanjutkan pencatatan setelah perangkat dihidupkan ulang atau aplikasi diperbarui.','<strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS:</strong> mencegah penghemat baterai menghentikan pencatatan. Bersifat permintaan; keputusan ada pada Anda.','<strong>Akses folder media (Storage Access Framework):</strong> hanya untuk folder media WhatsApp atau Telegram yang <em>Anda pilih sendiri</em>. Aplikasi tidak meminta akses ke seluruh penyimpanan.','<strong>INTERNET, ACCESS_NETWORK_STATE, AD_ID:</strong> untuk pemeriksaan DNS pemblokir iklan dan memuat iklan. Tidak dipakai untuk mengirim isi pesan atau media Anda.','Aplikasi <strong>tidak</strong> meminta izin kontak, SMS, lokasi, kamera, mikrofon, maupun daftar panggilan.'])],
+  ['Data yang diproses',`<p>Diproses dan disimpan <strong>di perangkat Anda</strong>:</p>${ul(['Isi pesan, nama pengirim, nama obrolan/grup, waktu pesan, dan nama aplikasi asal, sebagaimana tampil pada notifikasi.','Penanda apakah suatu pesan terdeteksi dihapus.','File media (foto, video, pesan suara, dokumen, stiker) bila Anda memilih folder media, atau gambar pratinjau dalam notifikasi.','Pengaturan aplikasi (aplikasi yang dipantau, lama penyimpanan, bahasa, folder, persetujuan).','Data teknis yang diproses SDK iklan saat iklan dimuat; terpisah dari isi pesan dan media Anda.'])}<p><strong>Catatan:</strong> jika Anda mengaktifkan aplikasi SMS, pesan di notifikasi, termasuk kode verifikasi (OTP), ikut tersimpan di perangkat Anda. Aktifkan hanya bila perlu.</p>`],
+  ['Iklan dan mitra iklan',`<p><strong>Isi pesan dan media Anda tidak dikirim ke server kami maupun mitra iklan</strong>, tidak dijual, dan tidak dibagikan. Aplikasi tidak menyediakan akun atau Google Sign-In.</p>`+ads({freq:' Iklan layar penuh dibatasi frekuensinya dan tidak ditampilkan saat aplikasi baru dibuka.',change:'Bila persetujuan tidak diberikan, iklan tidak dimuat. Pengguna di wilayah tersebut dapat mengubah pilihan lewat Pengaturan > Pengaturan privasi iklan.',dns:'<em>googleads.g.doubleclick.net</em>, <em>pagead2.googlesyndication.com</em>, <em>securepubads.g.doubleclick.net</em>, <em>adservice.google.com</em>, dan <em>connectivitycheck.gstatic.com</em>',nodata:'isi pesan, identitas, maupun data pribadi Anda'})],
+  ['Kontrol dan penghapusan data',`<div id="chat-saver-hapus"><p>Chat Saver tidak memiliki akun, sehingga tidak ada data di server kami untuk dihapus. Anda mengendalikan data di perangkat sendiri:</p>${ul(['<strong>Hapus semua data:</strong> Pengaturan > Lainnya > Hapus semua data (menghapus seluruh pesan dan file media).','<strong>Hapus satu obrolan:</strong> tekan lama obrolan pada daftar Obrolan.','<strong>Hapus otomatis:</strong> atur penyimpanan 7, 30, atau 90 hari di Pengaturan.','<strong>Pilih aplikasi yang dipantau:</strong> matikan yang tidak ingin dicatat.','<strong>Cabut akses:</strong> matikan Akses Notifikasi atau lepas folder media kapan saja.','<strong>Copot aplikasi</strong> menghapus seluruh datanya dari perangkat.','Persetujuan pada layar pembuka dapat ditinjau dengan menghapus data aplikasi atau memasang ulang.'])}<p>Untuk menghubungi kami: ${MAIL}, subjek "Chat Saver - Privasi".</p></div>`],
+  ['Penyimpanan, keamanan, dan cadangan',`<p>Pesan disimpan di basis data lokal dan media di penyimpanan internal privat aplikasi, dilindungi <em>sandbox</em> Android sehingga tidak dapat dibuka aplikasi lain pada perangkat yang tidak dimodifikasi. Kami menyarankan mengaktifkan kunci layar. Data ini <strong>dikecualikan dari Cadangan Otomatis Google</strong>, sehingga tidak terunggah ke akun Google Anda dan tidak dapat dipulihkan otomatis saat pindah perangkat. Pesan yang Anda buka atau bagikan ke aplikasi lain lewat tombol Buka/Bagikan sepenuhnya atas tindakan Anda.</p>`],
+  ['Pesan pihak lain dan merek dagang',`<p>Pesan yang tersimpan berasal dari kontak Anda. Gunakan aplikasi hanya pada perangkat milik Anda, hanya untuk pesan yang Anda terima, dan sesuai hukum setempat. Aplikasi tidak dirancang untuk memantau perangkat atau percakapan orang lain tanpa sepengetahuan mereka. Chat Saver bersifat independen dan <strong>tidak berafiliasi, disponsori, atau didukung</strong> oleh WhatsApp, Meta, Tel
