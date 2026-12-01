@@ -1,0 +1,173 @@
+[
+    {
+        "appId": "com.KaryakuKreatif.SensorTools",
+        "title": "Sensor Tools - Cek Sensor HP",
+        "icon": "https://play-lh.googleusercontent.com/lqd2DlY8v89ZXHZ0mrdyxh449FY7F9DUZaddC6RGIXWMKq0gbJE-ZH2Pal4O8sVpEO4nqR0dlfvrhF-UcDCdKh0",
+        "summary": "Cek sensor apa saja di HP Anda dan coba alat ukur untuk tiap sensor.",
+        "scoreText": null,
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.SensorTools"
+    },
+    {
+        "appId": "com.KaryakuKreatif.SatelliteDetector",
+        "title": "Satellite Detector - Radar",
+        "icon": "https://play-lh.googleusercontent.com/dx0_aAW6I2vh-pHRtCCMx15Ir-Qh5nFVLYr_zjgJJDYnGqdYBTMxyHatd-YE7he7iQPzZq8ZF4NpISha9OYADA",
+        "summary": "Lihat posisi satelit di atas Anda lewat radar langit yang mengikuti kompas.",
+        "scoreText": null,
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.SatelliteDetector"
+    },
+    {
+        "appId": "com.KaryakuKreatif.ChatRecovery",
+        "title": "Chat Saver",
+        "icon": "https://play-lh.googleusercontent.com/BTFYcEdpI6odeHNMAgvIKv9rJ8z3crZ8EYGiBdmwVHnzYU7d-sycoas6dqPMKzFbBlMLvBgKwEPGvfohzQWM",
+        "summary": "Simpan salinan notifikasi pesan di perangkat, termasuk yang dihapus pengirim.",
+        "scoreText": null,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.ChatRecovery"
+    },
+    {
+        "appId": "com.KaryakuKreatif.OnOffTranslator",
+        "title": "Translator",
+        "icon": "https://play-lh.googleusercontent.com/rVrwxUwyQD4OgoVTUOSSG-g30E2-EqUsrkpdm9BjuXi2-1Ai7k9aKzbAgYNGXONNDw4J6znB1hjdrO-Ydb9HSWQ",
+        "summary": "Terjemahkan teks, suara, dan kamera ke 100+ bahasa, online maupun offline.",
+        "scoreText": null,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.OnOffTranslator"
+    },
+    {
+        "appId": "com.KaryakuKreatif.MorseDetector",
+        "title": "Morse Detector",
+        "icon": "https://play-lh.googleusercontent.com/NVgOo7uOC9ACAWtj20vWslGApeYbBqfbzFP8DmorAR5u09F_U3yGyUpO9MIKtSUcyJWErkDTFMS7ycWIFV0zmj0",
+        "summary": "Detektor dan konverter kode Morse: mikrofon, teks, suara, getar, fflashlight",
+        "scoreText": null,
+        "installs": "5+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.MorseDetector"
+    },
+    {
+        "appId": "com.KaryakuKreatif.GPS",
+        "title": "GPS Navigator",
+        "icon": "https://play-lh.googleusercontent.com/c3NosHmFtnwCusYcoPIbM6Ibcm-XGMosjqZgWxz2i4NXrR3LDsYuM7ConuNL1BUs_JDQbOTQbn75n8Cm7_sN",
+        "summary": "Peta online/offline, posisi GPS, arah, dan rute berkendara dalam satu aplikasi.",
+        "scoreText": null,
+        "installs": "5+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.GPS"
+    },
+    {
+        "appId": "com.KaryakuKreatif.AIOConverter",
+        "title": "Format Converter",
+        "icon": "https://play-lh.googleusercontent.com/8Yxomb6HH_2p0FBvwvwmJySGxDsv6P_GDlZYUHCjUfHAFtQkNce9lQnDEcTWv5sLryyRlcBtDKzqGFLC7iMReQ",
+        "summary": "Ubah format PDF, gambar, video, audio, dan dokumen langsung dari HP Anda.",
+        "scoreText": null,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.AIOConverter"
+    },
+    {
+        "appId": "com.KaryakuKreatif.FileTransfer",
+        "title": "File Transfer",
+        "icon": "https://play-lh.googleusercontent.com/rhs8N1DR2kqyIg0c-eiN5Euqi036bVBY8ThHp115JlomRa19-n0t4pV_RC-tO1uldgeNmlF_pGpyg1yZZIBGJmw",
+        "summary": "Kirim & terima file antar HP lewat WiFi atau hotspot yang sama, tanpa kuota.",
+        "scoreText": null,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.FileTransfer"
+    },
+    {
+        "appId": "com.KaryakuKreatif.CodeScanner",
+        "title": "Code Scanner",
+        "icon": "https://play-lh.googleusercontent.com/8bHU5NT5C5Ukp9E5O97kz58rOolNJKDNXOco4cqDWvie0FEt5C5eu-ztlZvWihhe1mSz1hC1BOmum9JECE6P6Q",
+        "summary": "Pindai QR code & barcode dari kamera atau galeri, plus buat kode sendiri.",
+        "scoreText": null,
+        "installs": "5+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CodeScanner"
+    },
+    {
+        "appId": "com.KaryakuKreatif.KuisFisika",
+        "title": "Kuis Fisika",
+        "icon": "https://play-lh.googleusercontent.com/5OMmiUbhutszbtV3AtWB0KoghYJouHpE8d_41BB41wFxteMU7wj7QxO0Cceje3cjmvDZcQjTLQJ-U5Tvbndg",
+        "summary": "Uji pemahaman hukum alam dan sainsmu lewat Kuis Fisika yang seru!",
+        "scoreText": null,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisFisika"
+    },
+    {
+        "appId": "com.karyaku.SimpleWiFiFileTransfer",
+        "title": "Papan Bersama WiFi",
+        "icon": "https://play-lh.googleusercontent.com/lVK3GTPi5AeXiKaLSo-JUpJ52n2kAlbgHzn76uM1nTJZJ2BAudYkUDJ_gCHIs0SAnn4YgRMU00lMlTn7EwxqPg",
+        "summary": "Daftar centang dan catatan yang bisa diedit bersama melalui WiFi, tanpa internet.",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleWiFiFileTransfer"
+    },
+    {
+        "appId": "com.karyaku.SimpleCodeScanner",
+        "title": "Scan Inspector: QR & Barcode",
+        "icon": "https://play-lh.googleusercontent.com/h227cPmgnLGaMq4DJYEMWkqOLLugkai91jktlqxUodxD8oZeJEDl-dIdm__mmzXJgLumdj4qO5907FXPy0cPfNA",
+        "summary": "Pindai QR dan barcode, baca QRIS, periksa tautan, ekspor hasil ke CSV.",
+        "scoreText": null,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleCodeScanner"
+    },
+    {
+        "appId": "com.Karyaku.MathQuiz",
+        "title": "Math Quiz: Latihan Hitung",
+        "icon": "https://play-lh.googleusercontent.com/o9RinE2UtmQvrweBkUTg9GgMQC6ewDuC6xdeB4zl-pMZBjz_NuNuwiYMBN1kvYV8_LfXZHDJy_jFxqF8VFJziQ",
+        "summary": "Latihan berhitung: sprint, survival, tabel perkalian, dan barisan angka.",
+        "scoreText": null,
+        "installs": "5+",
+        "url": "https://play.google.com/store/apps/details?id=com.Karyaku.MathQuiz"
+    },
+    {
+        "appId": "com.Karyaku.FreeIndonesiaSMSOnline",
+        "title": "SMS Planner: Template & Grup",
+        "icon": "https://play-lh.googleusercontent.com/xVEUiQhphiKAmvGAOpK27CiXNyHOgNPSoK9QyFbsPcGwgwpA6F7rCCcuXMnsC3L7s6GbGrsLmK3jhJFFXt4q",
+        "summary": "Susun SMS dengan template, grup penerima, dan penghitung jumlah SMS.",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.Karyaku.FreeIndonesiaSMSOnline"
+    },
+    {
+        "appId": "com.karyaku.offlineGPS",
+        "title": "GPS Toolkit: Koordinat & Trip",
+        "icon": "https://play-lh.googleusercontent.com/NI32Ba4M-LhH0FNQMihpPD_g4Sc4nz6NdwVYnnDe3jkx_XD7pm6UnSopl9ts0isvHu5fNnXnAk9TPaDrhYa_lGE",
+        "summary": "Koordinat DD/DMS/UTM, speedometer, rekam perjalanan ke GPX. Tanpa peta.",
+        "scoreText": null,
+        "installs": "10.000+",
+        "url": "https://play.google.com/store/apps/details?id=com.karyaku.offlineGPS"
+    },
+    {
+        "appId": "com.karyaku.KuisPulsaGratis2k20",
+        "title": "Kuis 2k26: Trivia Harian",
+        "icon": "https://play-lh.googleusercontent.com/ejwe2g-ozojx64JzeMRwyGTEW4hsaQb3Z3h11dBH5vMjv1uLp-LORbC1rse8p42e-eL6GBZBvQc8x29VJ3AT",
+        "summary": "Kuis pengetahuan umum: tantangan harian, 5 kategori, 75 soal berpenjelasan.",
+        "scoreText": null,
+        "installs": "50.000+",
+        "url": "https://play.google.com/store/apps/details?id=com.karyaku.KuisPulsaGratis2k20"
+    },
+    {
+        "appId": "com.karyaku.SimpleChatRoom",
+        "title": "LAN Chat: Obrolan WiFi Lokal",
+        "icon": "https://play-lh.googleusercontent.com/0fEB4v3C-6GujxRaYToUNi78D3qnKd8_BLleCh7t4kpR61Mchcu-P19HMyOZlkdDwMF9Ird2rBBm1b2Gn2Bwsw",
+        "summary": "Mengobrol antarperangkat di WiFi yang sama, tanpa akun dan tanpa internet.",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleChatRoom"
+    },
+    {
+        "appId": "com.KaryakuKreatif.KuisMatematika",
+        "title": "Kuis Matematika",
+        "icon": "https://play-lh.googleusercontent.com/T4gaeNNCGYCVG64jWK2CCNdvprK5NulyvbbDerF2wrLT8xNNj65rZ2eX6ntJIms6DgrsLJB3YOOpLJ5o1mWWO80",
+        "summary": "Latih kemampuan berhitung dan asah otakmu lewat Kuis Matematika yang seru!",
+        "scoreText": null,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisMatematika"
+    },
+    {
+        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
+        "title": "Kuis Pengetahuan Umum",
+        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
+        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
+    }
+]

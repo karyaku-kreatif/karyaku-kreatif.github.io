@@ -1,0 +1,9 @@
+# aplikasi yang tidak terbaca scraper, satu package per baris
+com.karyaku.SimpleWiFiFileTransfer
+com.karyaku.SimpleCodeScanner
+com.Karyaku.MathQuiz
+com.Karyaku.FreeIndonesiaSMSOnline
+com.karyaku.offlineGPS
+com.karyaku.KuisPulsaGratis2k20
+com.karyaku.SimpleChatRoom
+com.karyaku.KaryakuOnlineTranslator
