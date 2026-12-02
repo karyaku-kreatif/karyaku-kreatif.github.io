@@ -14,7 +14,7 @@
         "icon": "https://play-lh.googleusercontent.com/dx0_aAW6I2vh-pHRtCCMx15Ir-Qh5nFVLYr_zjgJJDYnGqdYBTMxyHatd-YE7he7iQPzZq8ZF4NpISha9OYADA",
         "summary": "Lihat posisi satelit di atas Anda lewat radar langit yang mengikuti kompas.",
         "scoreText": null,
-        "installs": "0+",
+        "installs": "1+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.SatelliteDetector"
     },
     {
@@ -90,6 +90,15 @@
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisFisika"
     },
     {
+        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
+        "title": "Kuis Pengetahuan Umum",
+        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
+        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
+    },
+    {
         "appId": "com.karyaku.SimpleWiFiFileTransfer",
         "title": "Papan Bersama WiFi",
         "icon": "https://play-lh.googleusercontent.com/lVK3GTPi5AeXiKaLSo-JUpJ52n2kAlbgHzn76uM1nTJZJ2BAudYkUDJ_gCHIs0SAnn4YgRMU00lMlTn7EwxqPg",
@@ -160,14 +169,5 @@
         "scoreText": null,
         "installs": "10+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisMatematika"
-    },
-    {
-        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
-        "title": "Kuis Pengetahuan Umum",
-        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
-        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
-        "scoreText": null,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
     }
 ]
