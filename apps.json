@@ -1,5 +1,23 @@
 [
     {
+        "appId": "com.KaryakuKreatif.GeoSpoof",
+        "title": "GeoSpoof - Simulator Lokasi",
+        "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZBjx52woM8wZlaQFH5153yeBzbuNrRVp2ihJLHTxCnZj_Zg42k2LOV3-O5vDDGWwuox6fkNRvgkkxoZyzbGh8meAKCDA",
+        "summary": "Simulasi lokasi untuk uji aplikasi: pilih titik di peta, rute, dan joystick.",
+        "scoreText": null,
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.GeoSpoof"
+    },
+    {
+        "appId": "com.KaryakuKreatif.CoordinateCamera",
+        "title": "Coordinate Camera - Foto GPS",
+        "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha2LjuBOUklBQve4SkNdrRCbKrbwfbgkR6wSRTUm9it12tVIxko21UGOeOCBWxC2rDPzBVBJScRyqOMwpgir22WFLXKVA",
+        "summary": "Kamera dengan peta mini, koordinat GPS, alamat, dan kompas di setiap foto.",
+        "scoreText": null,
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CoordinateCamera"
+    },
+    {
         "appId": "com.KaryakuKreatif.SensorTools",
         "title": "Sensor Tools - Cek Sensor HP",
         "icon": "https://play-lh.googleusercontent.com/lqd2DlY8v89ZXHZ0mrdyxh449FY7F9DUZaddC6RGIXWMKq0gbJE-ZH2Pal4O8sVpEO4nqR0dlfvrhF-UcDCdKh0",
@@ -72,24 +90,6 @@
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.FileTransfer"
     },
     {
-        "appId": "com.KaryakuKreatif.CodeScanner",
-        "title": "Code Scanner",
-        "icon": "https://play-lh.googleusercontent.com/8bHU5NT5C5Ukp9E5O97kz58rOolNJKDNXOco4cqDWvie0FEt5C5eu-ztlZvWihhe1mSz1hC1BOmum9JECE6P6Q",
-        "summary": "Pindai QR code & barcode dari kamera atau galeri, plus buat kode sendiri.",
-        "scoreText": null,
-        "installs": "5+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CodeScanner"
-    },
-    {
-        "appId": "com.KaryakuKreatif.KuisFisika",
-        "title": "Kuis Fisika",
-        "icon": "https://play-lh.googleusercontent.com/5OMmiUbhutszbtV3AtWB0KoghYJouHpE8d_41BB41wFxteMU7wj7QxO0Cceje3cjmvDZcQjTLQJ-U5Tvbndg",
-        "summary": "Uji pemahaman hukum alam dan sainsmu lewat Kuis Fisika yang seru!",
-        "scoreText": null,
-        "installs": "10+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisFisika"
-    },
-    {
         "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
         "title": "Kuis Pengetahuan Umum",
         "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
@@ -160,6 +160,24 @@
         "scoreText": null,
         "installs": "100+",
         "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleChatRoom"
+    },
+    {
+        "appId": "com.KaryakuKreatif.CodeScanner",
+        "title": "Code Scanner",
+        "icon": "https://play-lh.googleusercontent.com/8bHU5NT5C5Ukp9E5O97kz58rOolNJKDNXOco4cqDWvie0FEt5C5eu-ztlZvWihhe1mSz1hC1BOmum9JECE6P6Q",
+        "summary": "Pindai QR code & barcode dari kamera atau galeri, plus buat kode sendiri.",
+        "scoreText": null,
+        "installs": "5+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CodeScanner"
+    },
+    {
+        "appId": "com.KaryakuKreatif.KuisFisika",
+        "title": "Kuis Fisika",
+        "icon": "https://play-lh.googleusercontent.com/5OMmiUbhutszbtV3AtWB0KoghYJouHpE8d_41BB41wFxteMU7wj7QxO0Cceje3cjmvDZcQjTLQJ-U5Tvbndg",
+        "summary": "Uji pemahaman hukum alam dan sainsmu lewat Kuis Fisika yang seru!",
+        "scoreText": null,
+        "installs": "10+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisFisika"
     },
     {
         "appId": "com.KaryakuKreatif.KuisMatematika",
