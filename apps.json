@@ -18,12 +18,21 @@
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CoordinateCamera"
     },
     {
+        "appId": "com.KaryakuKreatif.Kalender",
+        "title": "Simple Kalender Indonesia",
+        "icon": "https://play-lh.googleusercontent.com/ngukZq0oarv5x0talkrMHctOQU2tDrTiH6C72WK5hca6iu2YJ93w88bCVaqfsvnDiLZKbozu_Rm5pjAhrQrvbh4",
+        "summary": "Kalender Masehi, Hijriah & Jawa, libur nasional. Bukan aplikasi pemerintah.",
+        "scoreText": null,
+        "installs": "0+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.Kalender"
+    },
+    {
         "appId": "com.KaryakuKreatif.SensorTools",
         "title": "Sensor Tools - Cek Sensor HP",
         "icon": "https://play-lh.googleusercontent.com/lqd2DlY8v89ZXHZ0mrdyxh449FY7F9DUZaddC6RGIXWMKq0gbJE-ZH2Pal4O8sVpEO4nqR0dlfvrhF-UcDCdKh0",
         "summary": "Cek sensor apa saja di HP Anda dan coba alat ukur untuk tiap sensor.",
         "scoreText": null,
-        "installs": "0+",
+        "installs": "1+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.SensorTools"
     },
     {
@@ -79,15 +88,6 @@
         "scoreText": null,
         "installs": "10+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.AIOConverter"
-    },
-    {
-        "appId": "com.KaryakuKreatif.FileTransfer",
-        "title": "File Transfer",
-        "icon": "https://play-lh.googleusercontent.com/rhs8N1DR2kqyIg0c-eiN5Euqi036bVBY8ThHp115JlomRa19-n0t4pV_RC-tO1uldgeNmlF_pGpyg1yZZIBGJmw",
-        "summary": "Kirim & terima file antar HP lewat WiFi atau hotspot yang sama, tanpa kuota.",
-        "scoreText": null,
-        "installs": "1+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.FileTransfer"
     },
     {
         "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
@@ -160,6 +160,15 @@
         "scoreText": null,
         "installs": "100+",
         "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleChatRoom"
+    },
+    {
+        "appId": "com.KaryakuKreatif.FileTransfer",
+        "title": "File Transfer",
+        "icon": "https://play-lh.googleusercontent.com/rhs8N1DR2kqyIg0c-eiN5Euqi036bVBY8ThHp115JlomRa19-n0t4pV_RC-tO1uldgeNmlF_pGpyg1yZZIBGJmw",
+        "summary": "Kirim & terima file antar HP lewat WiFi atau hotspot yang sama, tanpa kuota.",
+        "scoreText": null,
+        "installs": "1+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.FileTransfer"
     },
     {
         "appId": "com.KaryakuKreatif.CodeScanner",
