@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pembuat QR Code Gratis | Karyaku Kreatif</title>
+<meta name="description" content="Buat QR code dari tautan atau teks, lalu unduh sebagai gambar PNG. Gratis, tanpa daftar, dan tanpa pelacakan.">
+<link rel="canonical" href="https://karyaku-kreatif.github.io/alat/pembuat-qr-code.html">
+<link rel="icon" type="image/webp" href="/unnamed.webp">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav a,footer a{color:#cbd5e1} nav a:hover,footer a:hover,.prose a{color:#60a5fa}
+.prose h2{font-size:1.35rem;font-weight:700;color:#fff;margin:2rem 0 .6rem}
+.prose p,.prose li{line-height:1.8;color:#cbd5e1;margin-bottom:1rem}
+.prose ul{list-style:disc;padding-left:1.4rem} .prose ol{list-style:decimal;padding-left:1.4rem}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7048543659399559" crossorigin="anonymous"></script>
+</head><body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+<header class="border-b border-slate-800"><div class="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+<a href="/" class="font-bold text-white text-lg">Karyaku Kreatif</a><nav class="flex gap-5 text-sm"><a href="/">Beranda</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/about.html">Tentang</a><a href="/contact.html">Kontak</a></nav></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 flex-grow w-full"><div class="prose"><p><a href="/alat/">&larr; Semua alat</a></p><h1 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Pembuat QR Code Gratis</h1><p>Tulis tautan, teks, nomor telepon, atau alamat email, lalu klik Buat QR. QR yang dihasilkan bersifat statis: isinya langsung tertanam di gambar, tanpa pelacakan dan tanpa tanggal kedaluwarsa.</p>
+<div class="space-y-3 my-4"><textarea id="t" rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" aria-label="Isi QR">https://karyaku-kreatif.github.io</textarea>
+<div class="flex flex-wrap gap-2 items-center"><select id="s" class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white"><option value="200">Kecil (200 px)</option><option value="280" selected>Sedang (280 px)</option><option value="400">Besar (400 px)</option></select>
+<button id="mk" class="bg-blue-600 hover:bg-blue-500 text-white rounded-lg px-4 py-2 font-semibold">Buat QR</button><button id="dl" class="bg-slate-700 hover:bg-slate-600 text-white rounded-lg px-4 py-2 font-semibold">Unduh PNG</button></div>
+<div id="q" class="inline-block bg-white p-3 rounded-lg"></div><p id="msg" class="text-sm text-slate-400"></p></div>
+<h2>Tips agar QR mudah dipindai</h2><ol><li>Gunakan warna gelap di atas latar terang dengan kontras tinggi.</li><li>Jangan memperkecil QR di bawah sekitar 2 cm saat dicetak.</li><li>Sisakan area putih di sekeliling QR.</li><li>Semakin panjang isi, semakin rapat pola QR. Gunakan tautan pendek jika perlu.</li><li>Selalu uji pindai sebelum mencetak banyak.</li></ol>
+<h2>Keamanan</h2><p>Jangan menaruh kata sandi atau data pribadi di QR yang dibagikan ke publik, karena siapa pun yang memindainya dapat membaca isinya.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const q=document.getElementById('q'),msg=document.getElementById('msg');
+function mk(){q.innerHTML='';msg.textContent='';const v=document.getElementById('t').value.trim(),z=+document.getElementById('s').value;
+if(!v){msg.textContent='Isi teks atau tautan terlebih dahulu.';return}
+if(typeof QRCode==='undefined'){msg.textContent='Pustaka QR gagal dimuat. Periksa koneksi internet lalu muat ulang halaman.';return}
+try{new QRCode(q,{text:v,width:z,height:z,correctLevel:QRCode.CorrectLevel.M})}catch(e){msg.textContent='Isi terlalu panjang untuk dijadikan QR. Persingkat teksnya.'}}
+document.getElementById('mk').onclick=mk;
+document.getElementById('dl').onclick=()=>{const c=q.querySelector('canvas');if(!c){msg.textContent='Buat QR terlebih dahulu.';return}const a=document.createElement('a');a.href=c.toDataURL('image/png');a.download='qr-code.png';a.click()};
+window.addEventListener('load',mk);
+</script>
+<p>Untuk memindai dan memeriksa QR, termasuk QRIS, coba aplikasi <a href="https://play.google.com/store/apps/details?id=com.karyaku.SimpleCodeScanner" target="_blank" rel="noopener">Scan Inspector</a> atau <a href="https://play.google.com/store/apps/details?id=com.KaryakuKreatif.CodeScanner" target="_blank" rel="noopener">Code Scanner</a>. Baca juga <a href="/blog/memeriksa-qr-code-qris-dan-bahaya-quishing.html">bahaya quishing</a>.</p></div></main>
+<footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400"><div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-3"><a href="/about.html">Tentang Kami</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Kebijakan Privasi</a><a href="/terms.html">Syarat Penggunaan</a><a href="/contact.html">Kontak</a></div><p>&copy; 2026 Karyaku Kreatif. All rights reserved.</p></footer></body></html>

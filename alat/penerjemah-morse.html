@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Penerjemah Kode Morse Online dengan Suara | Karyaku Kreatif</title>
+<meta name="description" content="Ubah teks ke kode Morse dan sebaliknya, lalu putar sebagai bunyi beep. Gratis, berjalan di peramban tanpa mengirim data.">
+<link rel="canonical" href="https://karyaku-kreatif.github.io/alat/penerjemah-morse.html">
+<link rel="icon" type="image/webp" href="/unnamed.webp">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav a,footer a{color:#cbd5e1} nav a:hover,footer a:hover,.prose a{color:#60a5fa}
+.prose h2{font-size:1.35rem;font-weight:700;color:#fff;margin:2rem 0 .6rem}
+.prose p,.prose li{line-height:1.8;color:#cbd5e1;margin-bottom:1rem}
+.prose ul{list-style:disc;padding-left:1.4rem} .prose ol{list-style:decimal;padding-left:1.4rem}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7048543659399559" crossorigin="anonymous"></script>
+</head><body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+<header class="border-b border-slate-800"><div class="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+<a href="/" class="font-bold text-white text-lg">Karyaku Kreatif</a><nav class="flex gap-5 text-sm"><a href="/">Beranda</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/about.html">Tentang</a><a href="/contact.html">Kontak</a></nav></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 flex-grow w-full"><div class="prose"><p><a href="/alat/">&larr; Semua alat</a></p><h1 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Penerjemah Kode Morse Online dengan Suara</h1><p>Ketik teks untuk mendapat kode Morse, atau tempel kode Morse (titik, garis, spasi, dan garis miring) untuk mendapat teks. Arah terjemahan dikenali otomatis.</p>
+<div class="space-y-3 my-4"><textarea id="i" rows="3" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" aria-label="Masukan">SOS HELLO WORLD</textarea>
+<div class="flex flex-wrap gap-2 items-center"><button id="tr" class="bg-blue-600 hover:bg-blue-500 text-white rounded-lg px-4 py-2 font-semibold">Terjemahkan</button><button id="pl" class="bg-slate-700 hover:bg-slate-600 text-white rounded-lg px-4 py-2 font-semibold">Putar suara</button><button id="st" class="bg-slate-700 hover:bg-slate-600 text-white rounded-lg px-4 py-2 font-semibold">Berhenti</button><button id="cp" class="bg-slate-700 hover:bg-slate-600 text-white rounded-lg px-4 py-2 font-semibold">Salin</button>
+<label class="text-sm text-slate-300">Kecepatan <input id="w" type="number" min="5" max="30" value="12" class="bg-slate-900 border border-slate-700 rounded px-2 py-1 w-16 text-white"> WPM</label></div>
+<div id="o" class="bg-slate-900/60 border border-slate-800 rounded-lg p-3 font-mono text-sm break-all min-h-[3rem]"></div></div>
+<h2>Aturan waktu Morse</h2><ul><li>Titik (dit) berdurasi 1 satuan, garis (dah) berdurasi 3 satuan.</li><li>Jeda antar-elemen dalam satu huruf: 1 satuan.</li><li>Jeda antarhuruf: 3 satuan. Jeda antarkata: 7 satuan.</li><li>Pada kecepatan N WPM, 1 satuan berdurasi 1,2 / N detik.</li></ul>
+<p>Sinyal darurat SOS ditulis <code>... --- ...</code> dan dikirim sebagai satu rangkaian tanpa jeda antarhuruf.</p>
+<script>
+const M={A:'.-',B:'-...',C:'-.-.',D:'-..',E:'.',F:'..-.',G:'--.',H:'....',I:'..',J:'.---',K:'-.-',L:'.-..',M:'--',N:'-.',O:'---',P:'.--.',Q:'--.-',R:'.-.',S:'...',T:'-',U:'..-',V:'...-',W:'.--',X:'-..-',Y:'-.--',Z:'--..',0:'-----',1:'.----',2:'..---',3:'...--',4:'....-',5:'.....',6:'-....',7:'--...',8:'---..',9:'----.','.':'.-.-.-',',':'--..--','?':'..--..','/':'-..-.','-':'-....-','(':'-.--.',')':'-.--.-',':':'---...','@':'.--.-.','=':'-...-','!':'-.-.--'};
+const R=Object.fromEntries(Object.entries(M).map(([k,v])=>[v,k]));let ctx=null;
+const i=document.getElementById('i'),o=document.getElementById('o');
+function conv(){const t=i.value.trim();if(!t){o.textContent='';return''}
+if(/^[.\-·−_/\s]+$/.test(t)){const s=t.replace(/[·]/g,'.').replace(/[−_]/g,'-');const r=s.split(/\s*\/\s*|\s{3,}/).map(w=>w.trim().split(/\s+/).map(c=>R[c]||'?').join('')).join(' ');o.textContent=r;return s}
+const r=t.toUpperCase().split(/\s+/).map(w=>[...w].map(c=>M[c]||'').filter(Boolean).join(' ')).join(' / ');o.textContent=r;return r}
+document.getElementById('tr').onclick=conv;
+document.getElementById('cp').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(o.textContent);
+function stop(){if(ctx){ctx.close();ctx=null}}document.getElementById('st').onclick=stop;
+document.getElementById('pl').onclick=()=>{const code=conv();stop();if(!code)return;ctx=new (window.AudioContext||window.webkitAudioContext)();
+const u=1.2/Math.max(5,Math.min(30,+document.getElementById('w').value||12));let t=ctx.currentTime+.1;
+const beep=d=>{const os=ctx.createOscillator(),g=ctx.createGain();os.frequency.value=600;g.gain.value=.2;os.connect(g).connect(ctx.destination);os.start(t);os.stop(t+d);t+=d};
+const mo=/^[.\-\s/]+$/.test(code)?code:'';mo.split('').forEach(ch=>{if(ch==='.'){beep(u);t+=u}else if(ch==='-'){beep(3*u);t+=u}else if(ch===' '){t+=2*u}else if(ch==='/'){t+=4*u}})};
+conv();
+</script>
+<p>Ingin mendeteksi Morse lewat mikrofon atau memainkannya lewat getar dan senter HP? Coba aplikasi <a href="https://play.google.com/store/apps/details?id=com.KaryakuKreatif.MorseDetector" target="_blank" rel="noopener">Morse Detector</a>. Pemula bisa mulai dari <a href="/blog/belajar-kode-morse-untuk-pemula.html">panduan belajar Morse</a>.</p></div></main>
+<footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400"><div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-3"><a href="/about.html">Tentang Kami</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Kebijakan Privasi</a><a href="/terms.html">Syarat Penggunaan</a><a href="/contact.html">Kontak</a></div><p>&copy; 2026 Karyaku Kreatif. All rights reserved.</p></footer></body></html>

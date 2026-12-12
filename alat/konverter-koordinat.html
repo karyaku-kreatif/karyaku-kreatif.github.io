@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konverter Koordinat DD, DMS, DMM, dan UTM | Karyaku Kreatif</title>
+<meta name="description" content="Alat gratis untuk mengubah koordinat GPS antara derajat desimal (DD), derajat-menit-detik (DMS), derajat-menit desimal (DMM), dan UTM.">
+<link rel="canonical" href="https://karyaku-kreatif.github.io/alat/konverter-koordinat.html">
+<link rel="icon" type="image/webp" href="/unnamed.webp">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav a,footer a{color:#cbd5e1} nav a:hover,footer a:hover,.prose a{color:#60a5fa}
+.prose h2{font-size:1.35rem;font-weight:700;color:#fff;margin:2rem 0 .6rem}
+.prose p,.prose li{line-height:1.8;color:#cbd5e1;margin-bottom:1rem}
+.prose ul{list-style:disc;padding-left:1.4rem} .prose ol{list-style:decimal;padding-left:1.4rem}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7048543659399559" crossorigin="anonymous"></script>
+</head><body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+<header class="border-b border-slate-800"><div class="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+<a href="/" class="font-bold text-white text-lg">Karyaku Kreatif</a><nav class="flex gap-5 text-sm"><a href="/">Beranda</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/about.html">Tentang</a><a href="/contact.html">Kontak</a></nav></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 flex-grow w-full"><div class="prose"><p><a href="/alat/">&larr; Semua alat</a></p><h1 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Konverter Koordinat DD, DMS, DMM, dan UTM</h1><p>Masukkan koordinat dalam format apa pun, lalu lihat hasilnya dalam empat format sekaligus. Contoh DD: <code>-6.1754, 106.8272</code>. Contoh DMS: <code>6°10'31.4"S 106°49'37.9"E</code>.</p>
+<div class="space-y-3 my-4"><input id="c" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" value="-6.1754, 106.8272" aria-label="Koordinat"><button id="go" class="bg-blue-600 hover:bg-blue-500 text-white rounded-lg px-4 py-2 font-semibold">Konversi</button><div id="o" class="bg-slate-900/60 border border-slate-800 rounded-lg p-3 font-mono text-sm break-all"></div></div>
+<h2>UTM ke lintang-bujur</h2>
+<div class="grid grid-cols-2 gap-3 my-4"><input id="z" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" type="number" min="1" max="60" placeholder="Zona (1-60)" value="48"><select id="h" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white"><option value="N">Utara</option><option value="S" selected>Selatan</option></select><input id="e" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" type="number" placeholder="Easting (m)" value="701000"><input id="n" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" type="number" placeholder="Northing (m)" value="9317000"></div>
+<button id="go2" class="bg-blue-600 hover:bg-blue-500 text-white rounded-lg px-4 py-2 font-semibold">Konversi UTM</button><div id="o2" class="bg-slate-900/60 border border-slate-800 rounded-lg p-3 font-mono text-sm break-all mt-3"></div>
+<h2>Cara membaca hasil</h2><p>DD cocok untuk dibagikan lewat pesan. DMS dipakai di peta dan dokumen lama. UTM berbasis meter sehingga mudah untuk mengukur jarak di peta, dengan syarat zona dan belahan bumi (utara atau selatan) dibaca dengan benar. Wilayah Indonesia melintasi zona 46 sampai 54. Hasil perhitungan memakai datum WGS84, sama seperti GPS di HP.</p>
+<script>
+const A=6378137,F=1/298.257223563,K0=0.9996,N=F/(2-F),AA=A/(1+N)*(1+N*N/4+N**4/64);
+const al=[N/2-2*N*N/3+5*N**3/16,13*N*N/48-3*N**3/5,61*N**3/240],be=[N/2-2*N*N/3+37*N**3/96,N*N/48+N**3/15,17*N**3/480],de=[2*N-2*N*N/3-2*N**3,7*N*N/3-8*N**3/5,56*N**3/15];
+const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI,B='CDEFGHJKLMNPQRSTUVWX';
+function toUTM(lat,lon){const z=Math.floor((lon+180)/6)+1,l0=rad((z-1)*6-180+3),p=rad(lat),dl=rad(lon)-l0,s=Math.sin(p),q=2*Math.sqrt(N)/(1+N);
+const t=Math.sinh(Math.atanh(s)-q*Math.atanh(q*s)),xp=Math.atan2(t,Math.cos(dl)),ep=Math.atanh(Math.sin(dl)/Math.sqrt(1+t*t));
+let x=xp,e=ep;al.forEach((a,i)=>{const j=2*(i+1);x+=a*Math.sin(j*xp)*Math.cosh(j*ep);e+=a*Math.cos(j*xp)*Math.sinh(j*ep)});
+const band=B[Math.max(0,Math.min(19,Math.floor((lat+80)/8)))];return{z,band,E:500000+K0*AA*e,N:K0*AA*x+(lat<0?1e7:0)}}
+function fromUTM(z,south,E,Nn){const x=(Nn-(south?1e7:0))/(K0*AA),e=(E-500000)/(K0*AA);let xp=x,ep=e;
+be.forEach((b,i)=>{const j=2*(i+1);xp-=b*Math.sin(j*x)*Math.cosh(j*e);ep-=b*Math.cos(j*x)*Math.sinh(j*e)});
+const ch=Math.asin(Math.sin(xp)/Math.cosh(ep));let p=ch;de.forEach((d,i)=>{p+=d*Math.sin(2*(i+1)*ch)});
+return{lat:deg(p),lon:(z-1)*6-180+3+deg(Math.atan2(Math.sinh(ep),Math.cos(xp)))}}
+function dms(v,pos,neg){const a=Math.abs(v),d=Math.floor(a),m=Math.floor((a-d)*60),s=((a-d)*60-m)*60;return d+'°'+m+"'"+s.toFixed(2)+'"'+(v<0?neg:pos)}
+function dmm(v,pos,neg){const a=Math.abs(v),d=Math.floor(a);return d+'° '+((a-d)*60).toFixed(4)+"'"+(v<0?neg:pos)}
+function parse(t){t=t.trim();const g=[...t.matchAll(/(-?\d+(?:[.,]\d+)?)\s*(?:[°d]\s*(?:(\d+(?:[.,]\d+)?)\s*['′m]\s*)?(?:(\d+(?:[.,]\d+)?)\s*["″s]\s*)?)?\s*([NSEWnsew])?/g)].filter(m=>m[0].trim());
+if(g.length<2)return null;const f=s=>parseFloat(String(s).replace(',','.'));
+const v=m=>{let d=f(m[1]),neg=d<0||/^-/.test(m[1]);d=Math.abs(d)+(m[2]?f(m[2])/60:0)+(m[3]?f(m[3])/3600:0);const h=(m[4]||'').toUpperCase();if(h==='S'||h==='W')neg=true;return neg?-d:d};
+let a=v(g[0]),b=v(g[1]);if(/[EW]/i.test(g[0][4]||'')&&/[NS]/i.test(g[1][4]||''))[a,b]=[b,a];return[a,b]}
+document.getElementById('go').onclick=()=>{const r=parse(document.getElementById('c').value),o=document.getElementById('o');
+if(!r||Math.abs(r[0])>90||Math.abs(r[1])>180){o.textContent='Format tidak dikenali atau di luar rentang.';return}
+const[la,lo]=r,u=toUTM(la,lo);o.innerHTML='DD: '+la.toFixed(6)+', '+lo.toFixed(6)+'<br>DMS: '+dms(la,'N','S')+' '+dms(lo,'E','W')+'<br>DMM: '+dmm(la,'N','S')+' '+dmm(lo,'E','W')+'<br>UTM: '+u.z+u.band+' '+Math.round(u.E)+' mE '+Math.round(u.N)+' mN'};
+document.getElementById('go2').onclick=()=>{const z=+document.getElementById('z').value,E=+document.getElementById('e').value,Nn=+document.getElementById('n').value,o=document.getElementById('o2');
+if(!(z>=1&&z<=60)||isNaN(E)||isNaN(Nn)){o.textContent='Isi zona, easting, dan northing dengan benar.';return}
+const r=fromUTM(z,document.getElementById('h').value==='S',E,Nn);o.textContent='DD: '+r.lat.toFixed(6)+', '+r.lon.toFixed(6)};
+document.getElementById('go').click();document.getElementById('go2').click();
+</script>
+<p>Ingin merekam perjalanan ke file GPX dan melihat koordinat langsung di HP? Coba aplikasi <a href="https://play.google.com/store/apps/details?id=com.karyaku.offlineGPS" target="_blank" rel="noopener">GPS Toolkit</a>. Penjelasan lebih lengkap ada di artikel <a href="/blog/koordinat-utm-dan-rekam-perjalanan-gpx.html">Koordinat UTM dan Rekam Perjalanan GPX</a>.</p></div></main>
+<footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400"><div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-3"><a href="/about.html">Tentang Kami</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Kebijakan Privasi</a><a href="/terms.html">Syarat Penggunaan</a><a href="/contact.html">Kontak</a></div><p>&copy; 2026 Karyaku Kreatif. All rights reserved.</p></footer></body></html>

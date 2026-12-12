@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konverter Kalender: Masehi, Hijriah, Pasaran Jawa, dan Weton | Karyaku Kreatif</title>
+<meta name="description" content="Ubah tanggal Masehi menjadi tanggal Hijriah, hari pasaran Jawa, weton, dan neptu. Gratis dan berjalan di peramban.">
+<link rel="canonical" href="https://karyaku-kreatif.github.io/alat/konverter-kalender.html">
+<link rel="icon" type="image/webp" href="/unnamed.webp">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav a,footer a{color:#cbd5e1} nav a:hover,footer a:hover,.prose a{color:#60a5fa}
+.prose h2{font-size:1.35rem;font-weight:700;color:#fff;margin:2rem 0 .6rem}
+.prose p,.prose li{line-height:1.8;color:#cbd5e1;margin-bottom:1rem}
+.prose ul{list-style:disc;padding-left:1.4rem} .prose ol{list-style:decimal;padding-left:1.4rem}</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7048543659399559" crossorigin="anonymous"></script>
+</head><body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col">
+<header class="border-b border-slate-800"><div class="max-w-3xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+<a href="/" class="font-bold text-white text-lg">Karyaku Kreatif</a><nav class="flex gap-5 text-sm"><a href="/">Beranda</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/about.html">Tentang</a><a href="/contact.html">Kontak</a></nav></div></header>
+<main class="max-w-3xl mx-auto px-4 py-10 flex-grow w-full"><div class="prose"><p><a href="/alat/">&larr; Semua alat</a></p><h1 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Konverter Kalender: Masehi, Hijriah, Pasaran Jawa, dan Weton</h1><p>Pilih tanggal Masehi untuk melihat padanannya di kalender Hijriah dan Jawa, lengkap dengan weton dan neptu.</p>
+<div class="space-y-3 my-4"><input id="d" type="date" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-white" aria-label="Tanggal"><div id="o" class="bg-slate-900/60 border border-slate-800 rounded-lg p-3 font-mono text-sm break-all"></div></div>
+<h2>Cara membacanya</h2><ul><li><strong>Hijriah:</strong> dihitung dengan kalender Hijriah sipil (aritmetika), sehingga bisa berbeda satu hari dengan penetapan resmi yang berdasarkan hilal.</li><li><strong>Pasaran:</strong> siklus lima hari Legi, Pahing, Pon, Wage, Kliwon. Dipadukan dengan hari tujuh, kombinasinya berulang tiap 35 hari dan disebut weton.</li><li><strong>Neptu:</strong> jumlah nilai hari (Minggu 5, Senin 4, Selasa 3, Rabu 7, Kamis 8, Jumat 6, Sabtu 9) dan nilai pasaran (Legi 5, Pahing 9, Pon 7, Wage 4, Kliwon 8).</li></ul>
+<p>Tanggal libur nasional dan awal bulan Hijriah resmi ditetapkan pemerintah. Rujuk pengumuman resmi untuk keperluan penting seperti pernikahan atau ibadah.</p>
+<script>
+const HR=['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'],NH=[5,4,3,7,8,6,9],PS=['Legi','Pahing','Pon','Wage','Kliwon'],NP=[5,9,7,4,8];
+const d=document.getElementById('d'),o=document.getElementById('o');
+const now=new Date(),pad=n=>String(n).padStart(2,'0');d.value=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+function calc(){const m=d.value.match(/^(\d{4})-(\d{2})-(\d{2})$/);if(!m){o.textContent='Pilih tanggal.';return}
+const y=+m[1],mo=+m[2],da=+m[3],u=new Date(Date.UTC(y,mo-1,da,12)),days=Math.floor(Date.UTC(y,mo-1,da)/864e5),w=u.getUTCDay(),p=(((days+3)%5)+5)%5;
+let hij='(tidak tersedia di peramban ini)';try{hij=new Intl.DateTimeFormat('id-ID-u-ca-islamic-civil',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(u)}catch(e){}
+const mas=new Intl.DateTimeFormat('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(u);
+o.innerHTML='Masehi: '+mas+'<br>Hijriah: '+hij+'<br>Pasaran: '+PS[p]+'<br>Weton: '+HR[w]+' '+PS[p]+'<br>Neptu: '+NH[w]+' + '+NP[p]+' = '+(NH[w]+NP[p])}
+d.addEventListener('input',calc);calc();
+</script>
+<p>Aplikasi <a href="https://play.google.com/store/apps/details?id=com.KaryakuKreatif.Kalender" target="_blank" rel="noopener">Simple Kalender Indonesia</a> menampilkan ketiga sistem penanggalan ini langsung di HP. Pelajari perbedaannya di artikel <a href="/blog/kalender-masehi-hijriah-dan-jawa.html">Memahami Kalender Masehi, Hijriah, dan Pasaran Jawa</a>.</p></div></main>
+<footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400"><div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-3"><a href="/about.html">Tentang Kami</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Kebijakan Privasi</a><a href="/terms.html">Syarat Penggunaan</a><a href="/contact.html">Kontak</a></div><p>&copy; 2026 Karyaku Kreatif. All rights reserved.</p></footer></body></html>
