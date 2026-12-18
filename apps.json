@@ -32,7 +32,7 @@
         "icon": "https://play-lh.googleusercontent.com/lqd2DlY8v89ZXHZ0mrdyxh449FY7F9DUZaddC6RGIXWMKq0gbJE-ZH2Pal4O8sVpEO4nqR0dlfvrhF-UcDCdKh0",
         "summary": "Cek sensor apa saja di HP Anda dan coba alat ukur untuk tiap sensor.",
         "scoreText": null,
-        "installs": "5+",
+        "installs": "10+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.SensorTools"
     },
     {
@@ -88,15 +88,6 @@
         "scoreText": null,
         "installs": "10+",
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.AIOConverter"
-    },
-    {
-        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
-        "title": "Kuis Pengetahuan Umum",
-        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
-        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
-        "scoreText": null,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
     },
     {
         "appId": "com.karyaku.SimpleWiFiFileTransfer",
@@ -160,6 +151,15 @@
         "scoreText": null,
         "installs": "100+",
         "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleChatRoom"
+    },
+    {
+        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
+        "title": "Kuis Pengetahuan Umum",
+        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
+        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
     },
     {
         "appId": "com.KaryakuKreatif.FileTransfer",
