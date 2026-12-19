@@ -90,6 +90,15 @@
         "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.AIOConverter"
     },
     {
+        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
+        "title": "Kuis Pengetahuan Umum",
+        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
+        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
+        "scoreText": null,
+        "installs": "100+",
+        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
+    },
+    {
         "appId": "com.karyaku.SimpleWiFiFileTransfer",
         "title": "Papan Bersama WiFi",
         "icon": "https://play-lh.googleusercontent.com/lVK3GTPi5AeXiKaLSo-JUpJ52n2kAlbgHzn76uM1nTJZJ2BAudYkUDJ_gCHIs0SAnn4YgRMU00lMlTn7EwxqPg",
@@ -151,15 +160,6 @@
         "scoreText": null,
         "installs": "100+",
         "url": "https://play.google.com/store/apps/details?id=com.karyaku.SimpleChatRoom"
-    },
-    {
-        "appId": "com.KaryakuKreatif.KuisPengetahuanUmum",
-        "title": "Kuis Pengetahuan Umum",
-        "icon": "https://play-lh.googleusercontent.com/a9Y_V-mQfxP909ZR7XzV4rTe86ufukyqpylyxkNXneaVWLPL9Q3EthHTNG1Lro4-0ex11wZp7cH3JfyxTnYxt6c",
-        "summary": "Asah wawasan dan otakmu dengan tantangan Kuis Pengetahuan Umum yang seru!",
-        "scoreText": null,
-        "installs": "100+",
-        "url": "https://play.google.com/store/apps/details?id=com.KaryakuKreatif.KuisPengetahuanUmum"
     },
     {
         "appId": "com.KaryakuKreatif.FileTransfer",
