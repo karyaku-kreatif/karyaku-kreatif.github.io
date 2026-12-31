@@ -128,6 +128,7 @@ jobs:
                       'summary': d.get('summary'),
                       'scoreText': d.get('scoreText'),
                       'installs': d.get('installs'),
+                      'screenshots': (d.get('screenshots') or [])[:4],
                       'url': f"https://play.google.com/store/apps/details?id={d.get('appId')}"
                   })
               elif aid in old:
