@@ -38,6 +38,9 @@ const beep=d=>{const os=ctx.createOscillator(),g=ctx.createGain();os.frequency.v
 const mo=/^[.\-\s/]+$/.test(code)?code:'';mo.split('').forEach(ch=>{if(ch==='.'){beep(u);t+=u}else if(ch==='-'){beep(3*u);t+=u}else if(ch===' '){t+=2*u}else if(ch==='/'){t+=4*u}})};
 conv();
 </script>
-<p>Ingin mendeteksi Morse lewat mikrofon atau memainkannya lewat getar dan senter HP? Coba aplikasi <a href="https://play.google.com/store/apps/details?id=com.KaryakuKreatif.MorseDetector" target="_blank" rel="noopener">Morse Detector</a>. Pemula bisa mulai dari <a href="/blog/belajar-kode-morse-untuk-pemula.html">panduan belajar Morse</a>.</p></div></main>
+<p>Ingin mendeteksi Morse lewat mikrofon atau memainkannya lewat getar dan senter HP? Coba aplikasi <a href="https://play.google.com/store/apps/details?id=com.KaryakuKreatif.MorseDetector" target="_blank" rel="noopener">Morse Detector</a>. Pemula bisa mulai dari <a href="/blog/belajar-kode-morse-untuk-pemula.html">panduan belajar Morse</a>.</p><h2>Cara menulis kode</h2><p>Pisahkan huruf dengan spasi dan pisahkan kata dengan garis miring, mengikuti kebiasaan umum penulisan Morse. Contoh: SAYA ditulis <code>... .- -.-- .-</code>.</p>
+<h2>Beberapa angka dan huruf</h2><p>1 ditulis <code>.----</code>, 2 <code>..---</code>, 5 <code>.....</code>, dan 0 <code>-----</code>. Huruf E adalah <code>.</code>, T adalah <code>-</code>, dan S adalah <code>...</code>.</p>
+<h2>Kegunaan</h2><p>Morse dipakai untuk latihan pramuka, radio amatir, dan permainan sandi. Mulailah dari kata pendek, tebak dulu sendiri, baru cocokkan dengan hasil penerjemah.</p>
+</div></main>
 <footer class="border-t border-slate-800 py-8 text-center text-xs text-slate-400"><div class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-3"><a href="/about.html">Tentang Kami</a><a href="/apps.html">Aplikasi</a><a href="/alat/">Alat</a><a href="/blog/">Blog</a><a href="/privacy-policy/">Kebijakan Privasi</a><a href="/terms.html">Syarat Penggunaan</a><a href="/contact.html">Kontak</a></div><p>&copy; 2026 Karyaku Kreatif. All rights reserved.</p></footer><script src="/koran.js"></script>
 </body></html>

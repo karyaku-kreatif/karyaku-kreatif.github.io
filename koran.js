@@ -44,3 +44,16 @@ fetch('/blog/index.html').then(function(r){return r.ok?r.text():''}).then(functi
     betulkan();
   }).catch(function(){});
 })();
+/* screenshot asli dari Play Store di artikel */
+(function(){
+  var ids={"/blog/simulasi-lokasi-android-untuk-uji-aplikasi.html": ["com.KaryakuKreatif.GeoSpoof"], "/blog/foto-berstempel-gps-kamera-koordinat.html": ["com.KaryakuKreatif.CoordinateCamera"], "/blog/kalender-masehi-hijriah-dan-jawa.html": ["com.KaryakuKreatif.Kalender"], "/blog/cek-sensor-hp-android.html": ["com.KaryakuKreatif.SensorTools"], "/blog/melihat-posisi-satelit-radar-langit.html": ["com.KaryakuKreatif.SatelliteDetector"], "/blog/cara-kerja-penyimpan-notifikasi-chat.html": ["com.KaryakuKreatif.ChatRecovery"], "/blog/tips-menerjemahkan-teks-suara-kamera.html": ["com.KaryakuKreatif.OnOffTranslator"], "/blog/menerjemahkan-kode-morse-suara-getar-senter.html": ["com.KaryakuKreatif.MorseDetector"], "/blog/peta-offline-dan-koordinat-gps.html": ["com.KaryakuKreatif.GPS"], "/blog/cara-mengubah-format-file-di-hp.html": ["com.KaryakuKreatif.AIOConverter"], "/blog/manfaat-kuis-pengetahuan-umum.html": ["com.KaryakuKreatif.KuisPengetahuanUmum"], "/blog/daftar-centang-bersama-lewat-wifi.html": ["com.karyaku.SimpleWiFiFileTransfer"], "/blog/memeriksa-qr-code-qris-dan-bahaya-quishing.html": ["com.karyaku.SimpleCodeScanner"], "/blog/latihan-berhitung-cepat-tabel-perkalian.html": ["com.Karyaku.MathQuiz"], "/blog/menulis-sms-efisien-template-dan-hitungan.html": ["com.Karyaku.FreeIndonesiaSMSOnline"], "/blog/koordinat-utm-dan-rekam-perjalanan-gpx.html": ["com.karyaku.offlineGPS"], "/blog/trivia-harian-kebiasaan-belajar-singkat.html": ["com.karyaku.KuisPulsaGratis2k20"], "/blog/obrolan-wifi-lokal-tanpa-akun.html": ["com.karyaku.SimpleChatRoom"], "/blog/kirim-file-hp-ke-pc-lewat-browser.html": ["com.KaryakuKreatif.FileTransfer"], "/blog/mengenal-qr-code-dan-barcode.html": ["com.KaryakuKreatif.CodeScanner"], "/blog/cara-belajar-fisika-lewat-kuis.html": ["com.KaryakuKreatif.KuisFisika"], "/blog/strategi-latihan-matematika-lewat-kuis.html": ["com.KaryakuKreatif.KuisMatematika"]}[location.pathname]; if(!ids)return;
+  fetch('/apps.json?t='+Date.now()).then(function(r){return r.json()}).then(function(list){
+    var box=document.querySelector('main .prose');
+    list.forEach(function(a){
+      if(ids.indexOf(a.appId)<0||!a.screenshots||!a.screenshots.length)return;
+      var h=document.createElement('h2'),g=document.createElement('div'); h.textContent='Tampilan aplikasi '+a.title; g.className='shots';
+      a.screenshots.forEach(function(u,n){var i=new Image(); i.loading='lazy'; i.src=u; i.alt='Screenshot '+(n+1)+' '+a.title; g.append(i)});
+      box.append(h,g);
+    });
+  }).catch(function(){});
+})();

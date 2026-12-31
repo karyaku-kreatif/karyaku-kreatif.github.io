@@ -71,3 +71,4 @@ body>div.container{padding-bottom:1rem!important}
 body>div.container>.ticker+section{margin-top:1.25rem}
 body .ticker{margin:.75rem 0 1rem}
 body>.ticker,body>header+.ticker{margin-top:0}
+.shots{display:flex;gap:.75rem;overflow-x:auto;padding-bottom:.5rem}.shots img{height:22rem;width:auto;border:1px solid var(--ink)}
