@@ -149,6 +149,24 @@ jobs:
               print("Hasil kosong, apps.json TIDAK diubah.")
               sys.exit(1)
 
+          # Cadangan: kalau screenshot kosong, ambil langsung dari halaman Play Store
+          for a in apps:
+              if a.get('screenshots'):
+                  continue
+              aid = a['appId']
+              try:
+                  page = requests.get(f"https://play.google.com/store/apps/details?id={aid}&hl=en&gl=us", headers=headers, timeout=30).text
+                  found = []
+                  for tag in re.findall(r'<img[^>]+>', page):
+                      if 'data-screenshot-index' in tag or 'alt="Screenshot' in tag:
+                          m = re.search(r'(https://play-lh\.googleusercontent\.com/[A-Za-z0-9_\-/]+)', tag)
+                          if m and m.group(1) + '=w526' not in found:
+                              found.append(m.group(1) + '=w526')
+                  a['screenshots'] = found[:4] or old.get(aid, {}).get('screenshots', [])
+                  print(f"{aid}: {len(a['screenshots'])} screenshot (cadangan)")
+              except Exception as e:
+                  print(f"{aid}: screenshot gagal: {e}")
+
           with open('apps.json', 'w', encoding='utf-8') as f:
               json.dump(apps, f, ensure_ascii=False, indent=4)
           print(f"Berhasil: {len(apps)} aplikasi.")
