@@ -29,7 +29,12 @@ const len=gsm?u:s.length,one=gsm?160:70,part=gsm?153:67,n=len===0?0:(len<=one?1:
 o.innerHTML='Karakter: '+s.length+' (terhitung '+len+')<br>Encoding: '+(gsm?'GSM-7':'Unicode (UCS-2)')+'<br>Jumlah SMS per penerima: '+n+'<br>Sisa karakter di SMS terakhir: '+(len===0?0:cap-len)+'<br>Perkiraan total: '+(n*r)+' SMS &times; Rp'+p.toLocaleString('id-ID')+' = Rp'+(n*r*p).toLocaleString('id-ID')}
 ['input','change'].forEach(e=>document.addEventListener(e,calc));calc();
 </script>
-<p>Sering mengirim SMS dengan pola yang sama? Aplikasi <a href="https://play.google.com/store/apps/details?id=com.Karyaku.FreeIndonesiaSMSOnline" target="_blank" rel="noopener">SMS Planner</a> membantu menyusun template dan grup penerima. Tips lengkap ada di artikel <a href="/blog/menulis-sms-efisien-template-dan-hitungan.html">Menulis SMS Efisien</a>.</p><h2>Mengapa jumlah bagian penting</h2><p>Operator umumnya menagih per bagian SMS, bukan per pesan yang Anda lihat. Pesan yang lewat satu karakter saja dari batas akan menjadi dua bagian. Tarif tetap mengikuti operator masing-masing.</p>
+<p>Sering mengirim SMS dengan pola yang sama? Aplikasi <a href="https://play.google.com/store/apps/details?id=com.Karyaku.FreeIndonesiaSMSOnline" target="_blank" rel="noopener">SMS Planner</a> membantu menyusun template dan grup penerima. Tips lengkap ada di artikel <a href="/blog/menulis-sms-efisien-template-dan-hitungan.html">Menulis SMS Efisien</a>.</p><div style="max-width:336px;width:100%;margin:2rem auto;text-align:center;clear:both">
+<small>Iklan</small>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7048543659399559" data-ad-slot="9903371053" data-ad-format="rectangle" data-full-width-responsive="false"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<h2>Mengapa jumlah bagian penting</h2><p>Operator umumnya menagih per bagian SMS, bukan per pesan yang Anda lihat. Pesan yang lewat satu karakter saja dari batas akan menjadi dua bagian. Tarif tetap mengikuti operator masing-masing.</p>
 <h2>Batas karakter</h2><p>Huruf standar memuat 160 karakter untuk satu SMS atau 153 per bagian pada pesan panjang. Dengan emoji atau karakter Unicode, batasnya 70 atau 67.</p>
 <h2>Cara menghemat</h2><p>Hapus emoji, ganti tanda kutip miring dengan tanda kutip lurus, dan taruh informasi terpenting di kalimat pertama.</p>
 </div></main>
