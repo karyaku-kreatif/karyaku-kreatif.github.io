@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Playfair+Display:wght@700;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap');
+@view-transition{navigation:auto}
+:root{--paper:#ecebe4;--sheet:#f6f5f0;--ink:#161513;--grey:#55524b;--red:#a3201a;color-scheme:light}
+html body{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.09'/%3E%3C/svg%3E")!important;color:var(--ink)!important;font-family:'Source Serif 4',Georgia,serif!important}
+body [class*="text-white"],body [class*="text-slate-"],body .prose :is(p,li,h2,h3),body label{color:var(--ink)!important}
+body [class*="text-slate-4"],body [class*="text-slate-5"]{color:var(--grey)!important}
+body [class*="text-amber"],body [class*="text-red"]{color:var(--red)!important}
+body [class*="bg-slate-"],body [class*="from-slate"],body [class*="bg-amber"],body [class*="bg-red"]{background:transparent!important;backdrop-filter:none!important}
+body [class*="rounded"]{border-radius:0!important}
+body [class*="border"]{border-color:var(--ink)!important}
+body [class*="shadow"]{box-shadow:none!important}
+body :is(h1,h2,h3,summary){font-family:'Playfair Display',Georgia,serif!important}
+body a{color:var(--ink)}body .prose a{color:var(--red)!important;text-decoration:underline}
+body :is(input,textarea,select){background:var(--sheet)!important;color:var(--ink)!important;border:1.5px solid var(--ink)!important}
+body button,body button[class]{background:var(--ink)!important;color:var(--sheet)!important;border:2px solid var(--ink)!important}
+body button *{color:inherit!important}
+body button:hover{background:var(--red)!important}
+body :focus-visible{outline:3px solid var(--red)!important;outline-offset:2px}
+body #kalBox,body #cuacaBox{background:var(--sheet)!important;border:3px double var(--ink)!important}
+/* kepala koran */
+body .masthead{font-family:'UnifrakturMaguntia',serif!important;font-size:clamp(3rem,11vw,7.5rem)!important;font-weight:400!important;line-height:1.05;animation:press 1.1s cubic-bezier(.2,.9,.3,1) both}
+body header{border-bottom:6px double var(--ink)!important}
+body header nav{border-block:1px solid var(--ink);padding:.5rem 0;justify-content:center}
+.dateline{text-align:center;font-style:italic;font-size:.85rem;border-top:1px solid var(--ink);padding:.35rem}
+body header a:not(:has(img)),body footer a{background:linear-gradient(var(--red),var(--red)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+body header a:not(:has(img)):hover,body footer a:hover{background-size:100% 2px}
+/* berita berjalan */
+.ticker{display:flex;overflow:hidden;background:var(--ink);white-space:nowrap}
+.ticker b{background:var(--red);color:#fff;padding:.4rem .8rem;z-index:1}
+.ticker div{display:inline-block;padding:.4rem 0;color:var(--sheet);animation:run 60s linear infinite}
+.ticker:hover div{animation-play-state:paused}
+/* kolom berita */
+body #appGrid{gap:0!important;border-top:3px solid var(--ink)}
+body #appGrid>a{border:0!important;border-bottom:1px solid var(--ink)!important;border-right:1px solid var(--ink)!important;transform:none}
+body #appGrid>a:hover{background:var(--sheet)!important}
+body #appGrid h2{white-space:normal!important;font-size:1.2rem;line-height:1.2}
+body #appGrid p{font-size:.92rem!important;text-align:justify;hyphens:auto}
+body #appGrid img{filter:grayscale(1) contrast(1.15);transition:filter .5s,transform .5s}
+body #appGrid>a:hover img{filter:none;transform:rotate(-4deg) scale(1.12)}
+@media(min-width:768px){body #appGrid>a:first-child{grid-column:span 2;grid-row:span 2}
+body #appGrid>a:first-child h2{font-size:2.6rem}body #appGrid>a:first-child img{width:9rem;height:9rem}
+body #appGrid>a:first-child p{font-size:1.25rem!important}}
+body main .prose>p:first-of-type::first-letter{float:left;font:900 3.6em/.85 'Playfair Display',serif;padding:.08em .1em 0 0}
+.ink{opacity:0}.ink.on{animation:ink .7s ease-out both}
+@keyframes press{from{opacity:0;transform:scale(1.35);filter:blur(10px);letter-spacing:.08em}60%{opacity:1;transform:scale(.98);filter:none}to{transform:none}}
+@keyframes ink{from{opacity:0;filter:blur(7px) contrast(3);transform:rotate(-1.5deg) scale(1.05)}to{opacity:1;filter:none;transform:none}}
+@keyframes run{to{transform:translateX(-50%)}}
+::view-transition-old(root){animation:out .45s ease-in both;transform-origin:left center}
+::view-transition-new(root){animation:in .45s ease-out both}
+@keyframes out{to{transform:perspective(1600px) rotateY(-90deg);filter:brightness(.6)}}
+@keyframes in{from{opacity:.3}}
+::view-transition-old(root){z-index:2}
+@media(prefers-reduced-motion:reduce){*,::view-transition-old(root),::view-transition-new(root){animation:none!important;transition:none!important}.ink{opacity:1}}
