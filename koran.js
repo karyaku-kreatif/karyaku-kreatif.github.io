@@ -1,7 +1,7 @@
 (function(){
   var h=document.querySelector('body header'), tgl=new Date().toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   if(h){
-    var d=document.createElement('div'); d.className='dateline'; d.textContent=tgl+' · Edisi Indonesia'; h.appendChild(d);
+    var d=document.createElement('div'); d.className='dateline'; d.textContent=tgl+' · Edisi Indonesia'; h.prepend(d);
     var t=document.createElement('div'); t.className='ticker';
     var s='Aplikasi Android gratis di Google Play ◆ Alat daring: QR code, sandi Morse, kalender, koordinat ◆ Panduan terbaru ada di halaman Blog ◆ ';
     t.innerHTML='<b>Kabar</b><div><span></span><span></span></div>';
